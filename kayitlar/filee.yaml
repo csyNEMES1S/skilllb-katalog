@@ -11,7 +11,7 @@ kaynak:
   repo: KnifeLemon/Filee
   yol: skills/filee
   dal: main
-  sha: 57fb9c617602d76587f9de20427ec0208609b2eb
+  sha: b0a81d0c3720bcaf8610bb1769d4f4775d52bc4c
 gorseller:
   ikon: gorseller/filee/ikon.svg
   kapak: gorseller/filee/kapak.svg
