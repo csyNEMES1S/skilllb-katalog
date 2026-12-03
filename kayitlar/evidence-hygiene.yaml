@@ -10,7 +10,7 @@ kaynak:
   repo: elementalsouls/Claude-BugHunter
   yol: skills/evidence-hygiene
   dal: main
-  sha: 9a1863c682d3dcb0808aa3efdb42251e731cddda
+  sha: d283bd2c044b1dab660fe3a1b3f36a5daca3d58e
 gorseller:
   ikon: gorseller/evidence-hygiene/ikon.svg
   kapak: gorseller/evidence-hygiene/kapak.svg
