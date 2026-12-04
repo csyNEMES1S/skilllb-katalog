@@ -10,7 +10,7 @@ kaynak:
   repo: addyosmani/agent-skills
   yol: skills/git-workflow-and-versioning
   dal: main
-  sha: 884f64649779cd92804417c0baf564813b111bfc
+  sha: 39aa3f79f5ea1379befd035a8e9db6172cc0d38d
 gorseller:
   ikon: gorseller/git-workflow-and-versioning/ikon.svg
   kapak: gorseller/git-workflow-and-versioning/kapak.svg
