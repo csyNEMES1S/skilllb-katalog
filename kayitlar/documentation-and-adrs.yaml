@@ -10,7 +10,7 @@ kaynak:
   repo: addyosmani/agent-skills
   yol: skills/documentation-and-adrs
   dal: main
-  sha: 551c59cfddb6428be85364ba7588cf92c4c51448
+  sha: 3ae8214c13f7891e167305629e86b9d2e8bf2f3f
 gorseller:
   ikon: gorseller/documentation-and-adrs/ikon.svg
   kapak: gorseller/documentation-and-adrs/kapak.svg
