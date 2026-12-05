@@ -10,7 +10,7 @@ kaynak:
   repo: elementalsouls/Claude-BugHunter
   yol: skills/triage-validation
   dal: main
-  sha: 9a1863c682d3dcb0808aa3efdb42251e731cddda
+  sha: 841096dfd1a3f470ff35f51648a74cc75f140f9a
 gorseller:
   ikon: gorseller/triage-validation/ikon.svg
   kapak: gorseller/triage-validation/kapak.svg
