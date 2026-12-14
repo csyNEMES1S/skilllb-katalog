@@ -10,7 +10,7 @@ kaynak:
   repo: obsidianmd/obsidian-skills
   yol: plugins/obsidian/skills/obsidian-markdown
   dal: main
-  sha: e389391fa6fa7d1fdade84b205bc8cd745141e6e
+  sha: 253a2724e909a8d1945e50306c4ae3f48479646f
 gorseller:
   ikon: gorseller/obsidian-markdown/ikon.svg
   kapak: gorseller/obsidian-markdown/kapak.svg
