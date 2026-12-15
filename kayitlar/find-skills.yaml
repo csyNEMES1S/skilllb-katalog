@@ -10,7 +10,7 @@ kaynak:
   repo: vercel-labs/skills
   yol: skills/find-skills
   dal: main
-  sha: 773fb2c7bbf16781670a3520affc4abd0c6151ae
+  sha: 48f4d097ff5bf9692d28d728c345356aecf85c25
 gorseller:
   ikon: gorseller/find-skills/ikon.svg
   kapak: gorseller/find-skills/kapak.svg
