@@ -10,7 +10,7 @@ kaynak:
   repo: latent-spaces/brag
   yol: skills/brag-slim
   dal: main
-  sha: 7c98a0830fd2810c93b1f9da7d9edef98ed6ef8a
+  sha: 170deb98e20435d4beae28f6f95ae19c8c5a7ba0
 gorseller:
   ikon: gorseller/brag-slim/ikon.svg
   kapak: gorseller/brag-slim/kapak.svg
