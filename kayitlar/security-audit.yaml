@@ -10,7 +10,7 @@ kaynak:
   repo: cloudflare/security-audit-skill
   yol: skills/security-audit
   dal: main
-  sha: c1c8a8c1471069fb0e188eeaff69b8e8db6564a8
+  sha: 0f8d276b99c3d6ad50bd37c919d8ee76f92c5ba9
 gorseller:
   ikon: gorseller/security-audit/ikon.svg
   kapak: gorseller/security-audit/kapak.svg
