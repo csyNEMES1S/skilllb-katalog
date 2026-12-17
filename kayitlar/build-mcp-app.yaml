@@ -11,7 +11,7 @@ kaynak:
   repo: anthropics/claude-plugins-official
   yol: plugins/mcp-server-dev/skills/build-mcp-app
   dal: main
-  sha: f4b5494fb45946c1256e883001300dad87ffa036
+  sha: 9e4737cc9952deb4cf4774b1d0322cefdc618d74
 gorseller:
   ikon: gorseller/build-mcp-app/ikon.svg
   kapak: gorseller/build-mcp-app/kapak.svg
