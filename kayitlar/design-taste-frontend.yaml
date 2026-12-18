@@ -11,7 +11,7 @@ kaynak:
   repo: Leonxlnx/taste-skill
   yol: skills/taste-skill
   dal: main
-  sha: b900a8075fd7a2449bd6f414a2ae79657e95363c
+  sha: 8c8be5a24a8a75e803079bdc9424bafc6dd89e0b
 gorseller:
   ikon: gorseller/design-taste-frontend/ikon.svg
   kapak: gorseller/design-taste-frontend/kapak.svg
