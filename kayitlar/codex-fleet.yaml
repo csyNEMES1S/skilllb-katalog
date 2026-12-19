@@ -10,7 +10,7 @@ kaynak:
   repo: avenoxai/avenoxskills
   yol: skills/codex-fleet
   dal: main
-  sha: 18e74b8741f851d3362fe00c8f632bec391e947b
+  sha: 33f72d428425638db77a617c72a15bdb22083da5
 gorseller:
   ikon: gorseller/codex-fleet/ikon.svg
   kapak: gorseller/codex-fleet/kapak.svg
