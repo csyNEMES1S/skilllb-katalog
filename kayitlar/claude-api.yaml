@@ -10,7 +10,7 @@ kaynak:
   repo: anthropics/skills
   yol: skills/claude-api
   dal: main
-  sha: dbd4588f9e1033efb41dad4bef2f7947c8993d44
+  sha: 719bc4d770751e89b8937629f83a2f87bcdef070
 gorseller:
   ikon: gorseller/claude-api/ikon.svg
   kapak: gorseller/claude-api/kapak.svg
