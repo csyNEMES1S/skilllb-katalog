@@ -10,7 +10,7 @@ kaynak:
   repo: addyosmani/agent-skills
   yol: skills/spec-driven-development
   dal: main
-  sha: 480bed13919a6c03193725b4313b7c1a61a83c51
+  sha: 81d7b7090c63739b3a70d2616d16aabfee51c2ac
 gorseller:
   ikon: gorseller/spec-driven-development/ikon.svg
   kapak: gorseller/spec-driven-development/kapak.svg
