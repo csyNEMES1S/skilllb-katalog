@@ -10,7 +10,7 @@ kaynak:
   repo: heydamir/unslop
   yol: skills/unslop
   dal: main
-  sha: 5cd3b65ceed91782f9d339d3d2eff834fdaf5495
+  sha: 86c7e48a902b3ebab404a79489efdf16ae068773
 gorseller:
   ikon: gorseller/unslop/ikon.svg
   kapak: gorseller/unslop/kapak.svg
