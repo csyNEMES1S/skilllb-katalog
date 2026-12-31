@@ -11,7 +11,7 @@ kaynak:
   repo: alirezarezvani/claude-skills
   yol: marketing-skill/skills/aeo
   dal: main
-  sha: f11fccbb2bfada760b26b3c8d581dc7dc9984a9d
+  sha: 766b270f9e09412ffc2c9fd48c04ff0446666fcf
 gorseller:
   ikon: gorseller/aeo/ikon.svg
   kapak: gorseller/aeo/kapak.svg
