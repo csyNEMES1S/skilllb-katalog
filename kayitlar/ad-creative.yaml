@@ -11,7 +11,7 @@ kaynak:
   repo: alirezarezvani/claude-skills
   yol: marketing-skill/skills/ad-creative
   dal: main
-  sha: b078bb8996405fe980c384136f6ed9226cbf2489
+  sha: 766b270f9e09412ffc2c9fd48c04ff0446666fcf
 gorseller:
   ikon: gorseller/ad-creative/ikon.svg
   kapak: gorseller/ad-creative/kapak.svg
