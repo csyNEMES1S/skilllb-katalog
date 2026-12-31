@@ -10,7 +10,7 @@ kaynak:
   repo: alirezarezvani/claude-skills
   yol: product-team/design-qa/skills/design-qa
   dal: main
-  sha: 99ed0a750b6033f35a69083ba7cf2070bcb5c30c
+  sha: 766b270f9e09412ffc2c9fd48c04ff0446666fcf
 gorseller:
   ikon: gorseller/design-qa/ikon.svg
   kapak: gorseller/design-qa/kapak.svg
